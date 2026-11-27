@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psych4Everybody | Free psychology learning sites</title>
+<meta name="description" content="Free psychology sites with no login: plain-language relationship psychology for adults, plus revision notes and practice for AP Psychology, IB Psychology (2027) and Intro to Psychology.">
+<link rel="canonical" href="https://psych4everybody.github.io/landing-page/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Psych4Everybody | Free psychology learning sites">
+<meta property="og:description" content="Plain-language relationship psychology for adults, plus free revision for AP, IB and Intro to Psychology.">
+<meta property="og:url" content="https://psych4everybody.github.io/landing-page/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Psych4Everybody","url":"https://psych4everybody.github.io/landing-page/",
+ "description":"Free psychology learning sites: relationship psychology for adults, and revision for AP Psychology, IB Psychology and Intro to Psychology.",
+ "hasPart":[
+  {"@type":"WebSite","name":"Psych4Everybody: The psychology of relationships","url":"https://psych4everybody.github.io/psych4everybody/"},
+  {"@type":"WebSite","name":"AP Psychology Revision Notes","url":"https://psych4everybody.github.io/ap-psych-notes/"},
+  {"@type":"WebSite","name":"AP Psychology Interactive Revision","url":"https://psych4everybody.github.io/psych-revision/"},
+  {"@type":"WebSite","name":"IB Psychology 2027 Revision","url":"https://psych4everybody.github.io/IBDP-Psychology-Assessment2027/"},
+  {"@type":"WebSite","name":"Intro to Psychology Revision","url":"https://psych4everybody.github.io/Intro-to-Psychology/"}]}
+</script>
+<style>
+/* VOICE: warm, clear, a teacher's front door.
+   IDEA: a library noticeboard of doors, one per site, each in its site's own colour.
+   PICTURE: two speech bubbles (the family motif) on a slate header band.
+   COLOUR and TYPE: the sites' shared palette (paper, slate, ink, rust) with each site's accent; Fraunces + Atkinson Hyperlegible.
+   LAYOUT: header band, one featured card for everyone, then a grid of student sites. */
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Fraunces';font-weight:600;font-display:swap;src:url(fonts/fraunces-latin-600-normal.woff2) format('woff2');}
+:root{color-scheme:light dark;
+  --bg:light-dark(#F4EFE6,#161D23);--card:light-dark(#FBF8F1,#1F2830);--line:light-dark(#DDD1BC,#33414C);
+  --ink:light-dark(#2F3E4A,#E6ECEF);--muted:light-dark(#56626C,#AEB9C0);--slate:#5E7584;--slate-dark:#44586A;
+  --rust:light-dark(#A2532F,#E39A76);--rust-dark:light-dark(#84421F,#F0B597);
+  --ap:light-dark(#2E75B6,#7DB3E6);--ib:light-dark(#2a6a92,#7FB8DC);--intro:light-dark(#5E7584,#A9BCC8);}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 'Atkinson Hyperlegible',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rust-dark)}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance}
+header{background:var(--slate);color:#fff;position:relative;overflow:hidden}
+header .in{max-width:1080px;margin:0 auto;padding:clamp(36px,6vw,72px) max(5vw,18px) clamp(40px,6vw,76px);position:relative;z-index:1}
+header h1{font-size:clamp(34px,5vw,52px);max-width:640px}
+header p{font-size:clamp(17px,2vw,20px);color:#E6ECEF;max-width:560px;margin-top:14px}
+header .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+header .chips span{background:var(--slate-dark);font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px}
+header svg{position:absolute;right:max(2vw,8px);bottom:0;height:88%;width:min(42%,420px);z-index:0}
+main{max-width:1080px;margin:0 auto;padding:clamp(28px,4vw,52px) max(5vw,18px) 56px}
+.label{font-size:14px;font-weight:700;color:var(--muted);margin:0 0 12px}
+.label+.label{margin-top:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;border-top:6px solid var(--c,var(--slate))}
+.card h3{font-size:24px}
+.card .who{font-size:14px;font-weight:700;color:var(--c,var(--muted))}
+.card p{color:var(--muted)}
+.card .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--c,var(--ink));color:var(--c,var(--ink))}
+.btn.solid{background:var(--c,var(--ink));color:light-dark(#fff,#10171C)}
+.btn:hover{filter:brightness(1.08)}
+.feature{--c:var(--rust);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:26px;align-items:center;padding:28px;margin-bottom:40px}
+.feature h2{font-size:clamp(28px,3.4vw,38px)}
+.feature .q{font-family:'Fraunces',Georgia,serif;font-size:19px;color:var(--ink);margin-top:2px}
+.feature ul{list-style:none;display:grid;gap:10px}
+.feature li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:15px}
+.feature li b{display:block;color:var(--ink)}
+.feature li span{color:var(--muted)}
+.feature li .soon{font-size:12px;font-weight:700;color:var(--muted);margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.ap{--c:var(--ap)}.ib{--c:var(--ib)}.intro{--c:var(--intro)}
+footer{max-width:1080px;margin:0 auto;padding:0 max(5vw,18px) 48px;color:var(--muted);font-size:15px}
+footer p+p{margin-top:6px}
+@media(max-width:760px){.feature{grid-template-columns:minmax(0,1fr)}header svg{opacity:.35;width:70%}}
+</style>
+</head>
+<body>
+
+<header>
+  <svg viewBox="0 0 420 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+    <g fill="none" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M130 40h170a26 26 0 0 1 26 26v52a26 26 0 0 1-26 26h-96l-34 28v-28h-40a26 26 0 0 1-26-26V66a26 26 0 0 1 26-26z" stroke="#9CB0BD"/>
+      <path d="M262 94h118a24 24 0 0 1 24 24v40a24 24 0 0 1-24 24h-18v18l-28-18h-72a24 24 0 0 1-24-24v-40a24 24 0 0 1 24-24z" stroke="#E39A76" fill="#5E7584"/>
+    </g>
+    <g fill="#E9DFCF"><circle cx="186" cy="92" r="7"/><circle cx="215" cy="92" r="7"/><circle cx="244" cy="92" r="7"/></g>
+  </svg>
+  <div class="in">
+    <h1>Free psychology, for students and for everyone else</h1>
+    <p>Plain-language guides and revision sites, built by a psychology teacher. Pick the one that fits you.</p>
+    <div class="chips"><span>Free</span><span>No login</span><span>Nothing tracked</span></div>
+  </div>
+</header>
+
+<main>
+  <p class="label">For everyone</p>
+  <section class="card feature" aria-labelledby="p4e">
+    <div>
+      <div class="who">Adults who never got the chance to study psychology</div>
+      <h2 id="p4e">Psych4Everybody: the psychology of relationships</h2>
+      <p class="q">Why do the same arguments keep happening?</p>
+      <p>What the research says about communication, conflict, attachment, love and friendship, in plain language, with a label on every idea saying how strong the evidence is.</p>
+      <div class="go"><a class="btn solid" href="/psych4everybody/">Visit Psych4Everybody</a><a class="btn" href="/psych4everybody/communication.html#a">Start with Communication and Conflict</a></div>
+    </div>
+    <ul aria-label="Topics">
+      <li><b>Communication and Conflict</b><span>Gottman's four horsemen, demand and withdraw, what helps</span></li>
+      <li><b>Change and Endings <span class="soon">Coming soon</span></b><span>Heartache, infidelity, how breakups unfold</span></li>
+      <li><b>Friendship and Loneliness <span class="soon">Coming soon</span></b><span>Why making friends as an adult is hard</span></li>
+      <li><b>Belonging and Attachment <span class="soon">Coming soon</span></b><span>What social media gets right and wrong</span></li>
+    </ul>
+  </section>
+
+  <p class="label">For students</p>
+  <div class="grid">
+    <section class="card ap" aria-labelledby="ap">
+      <div class="who">AP Psychology</div>
+      <h3 id="ap">AP Psychology Revision</h3>
+      <p>Notes for every unit and topic, interactive unit quizzes, and a bank of AP-style multiple-choice questions.</p>
+      <div class="go"><a class="btn solid" href="/ap-psych-notes/">Revision notes</a><a class="btn" href="/psych-revision/">Unit quizzes</a><a class="btn" href="/AP-psych-MCQ-Practice/practice.html">MCQ practice</a></div>
+    </section>
+    <section class="card ib" aria-labelledby="ib">
+      <div class="who">IB Diploma, first assessment 2027</div>
+      <h3 id="ib">IB Psychology Revision</h3>
+      <p>Papers 1, 2 and 3: what each question asks, how it is marked, and a method and worked example for every section.</p>
+      <div class="go"><a class="btn solid" href="/IBDP-Psychology-Assessment2027/">Open IB revision</a></div>
+    </section>
+    <section class="card intro" aria-labelledby="intro">
+      <div class="who">Introductory and college level</div>
+      <h3 id="intro">Intro to Psychology</h3>
+      <p>Research methods, social psychology, and personality and psychological disorders, with notes, quizzes and a timed test mode.</p>
+      <div class="go"><a class="btn solid" href="/Intro-to-Psychology/">Open Intro to Psychology</a></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <p>Every site is free and works without an account. Quiz answers and checklists stay in your own browser.</p>
+  <p>These sites explain research and support learning; they are not therapy or professional advice.</p>
+</footer>
+</body>
+</html>
